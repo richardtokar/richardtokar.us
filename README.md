@@ -11,10 +11,11 @@ The personal website and online resume of Richard Tokar, Computer Technology tea
 - **Background**: a short career timeline.
 - **Credentials & Education**: degrees, my New York State teaching certification, and industry certifications, with a link to verify them on Credly.
 - **Contact & Links**: email, LinkedIn, Credly, and YouTube.
+- **Privacy policy** ([`/privacy/`](https://richardtokar.us/privacy/)): for Richard Tokar Pin Stats, a personal app that reads statistics for my own Pinterest account, and for this site.
 
 ## How it's built and hosted
 
-The site is one `index.html` file with its styles written into the page. It uses system fonts and loads no frameworks, third-party scripts, web fonts, or analytics.
+The site is one `index.html` file, plus `privacy/index.html` for the privacy policy, each with its styles written into the page. It uses system fonts and loads no frameworks, third-party scripts, web fonts, or analytics.
 
 It's served by GitHub Pages from this repository. The `CNAME` file points the custom domain `richardtokar.us` at it, and `_config.yml` tells Jekyll to publish the `.well-known` folder, which it would otherwise skip.
 
